@@ -2,6 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Crônicas da Fronteira · Jogo tático</title>
     <meta
@@ -16,7 +17,7 @@
     <link rel="stylesheet" href="game.css?v=fileiras-1" />
     <script
       defer
-      src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"
+      src="pyodide/__PYODIDE_VERSION__/pyodide.js"
     ></script>
     <script defer src="characters.js?v=fileiras-1"></script>
     <script defer src="game.js?v=fileiras-1"></script>

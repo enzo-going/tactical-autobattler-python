@@ -182,8 +182,9 @@ Abra [localhost:8765](http://localhost:8765). Refaça o build depois de editar o
 fontes. Abrir `web/index.html` diretamente como arquivo não funciona: os módulos
 Python precisam ser servidos por HTTP.
 
-O navegador carrega Python por [Pyodide](https://pyodide.org/), via CDN, na
-primeira visita. Isso exige conexão. A partida roda localmente na aba, sem
+O primeiro build baixa e verifica a versão fixa de [Pyodide](https://pyodide.org/).
+Os builds seguintes reaproveitam a cópia verificada em `_site/`. O navegador
+carrega Python do próprio site. A partida roda localmente na aba, sem
 backend, conta ou envio das decisões a um servidor.
 
 ## Interface
