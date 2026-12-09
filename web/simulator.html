@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tactical Auto-Battler — laboratório de simulação</title>
 <meta name="description" content="Auto-battler tático em Python rodando direto no navegador via Pyodide: escolha os comandantes, assista à batalha rodada a rodada na arena animada e rode torneios round-robin sem instalar nada.">
@@ -278,7 +279,7 @@
   </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="pyodide/__PYODIDE_VERSION__/pyodide.js"></script>
 <script src="replay-state.js?v=review-1"></script>
 <script src="app.js?v=review-1"></script>
 </body>
